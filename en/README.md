@@ -12,6 +12,7 @@ Static reverse-engineering analysis of a Unity/il2cpp iOS binary.
 | [04_integrity.md](04_integrity.md) | FairPlay DRM + App Attest |
 | [05_hooks.md](05_hooks.md) | Hook/injection detection |
 | [06_stealth.md](06_stealth.md) | Stealth techniques |
+| [07_sideload.md](07_sideload.md) | Sideload / build-type detection |
 
 ## Detection Layers at a Glance
 
@@ -39,5 +40,11 @@ Static reverse-engineering analysis of a Unity/il2cpp iOS binary.
 │                                                                 │
 │  [Stealth]                                                      │
 │    └── il2cpp:     dlsym+fopen iOS version  → sub_1E989F4       │
+│                                                                 │
+│  [Sideload]                                                     │
+│    ├── Mintegral:  mobileprovision presence → MTGDeviceHandler  │
+│    ├── IronSource: SC_Info + FairPlay       → +[APMAEU isFAS]  │
+│    ├── IronSource: full profile parser      → sub_16FA204       │
+│    └── AdMob:      get-task-allow byte scan → GADCrashReporter  │
 └─────────────────────────────────────────────────────────────────┘
 ```
