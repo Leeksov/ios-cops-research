@@ -1,0 +1,87 @@
+# Jailbreak Detection Paths
+# All paths found in the binary, grouped by source
+
+# ============================================================
+# SOURCE: Google AdMob — gadjs_gjbs (RC4-encrypted, key: "7a8f7h58")
+# Function: gadjs_gjbs @ 0x23DF70  →  gadjs_fua @ 0x244BCC
+# Encrypted hex at 0x3f1c563, pointer at 0x4a4b530
+# Decryption: RC4(key="7a8f7h58", data=unhex(encrypted))
+# ============================================================
+/bin/bash
+/usr/sbin/sshd
+/Applications/Cydia.app
+/Applications/blackra1n.app
+/Applications/FakeCarrier.app
+/Applications/Icy.app
+/Applications/IntelliScreen.app
+/Applications/MxTube.app
+/Applications/RockApp.app
+/Applications/SBSettings.app
+/Applications/WinterBoard.app
+/etc/apt
+/Library/MobileSubstrate/MobileSubstrate.dylib
+/Library/MobileSubstrate/DynamicLibraries/LiveClock.plist
+/Library/MobileSubstrate/DynamicLibraries/Veency.plist
+/private/var/lib/cydia
+/private/var/lib/apt/
+/private/var/mobile/Library/SBSettings/Themes
+/private/var/stash
+/private/var/tmp/cr
+/private/var/tmp/crw
+/private/var/tmp/cydia.log
+/private/var/tmp/st_data
+/System/Library/LaunchDaemons/com.ikey.bbot.plist
+/System/Library/LaunchDaemons/com.saurik.Cydia.Startup.plist
+/var/root/test.app
+
+# ============================================================
+# SOURCE: Google AdMob — sub_23D804 (RC4-encrypted, key: "7a8f7h58")
+# Function: sub_23D804 @ 0x23D804
+# Encrypted hex at 0x3f1c44b, pointer at 0x4a4b4e8
+# ============================================================
+/Developer/usr/bin/debugserver
+
+# ============================================================
+# SOURCE: IronSource SDK — sub_B3B8 @ 0x0B3B8
+# Method: plain fopen(..., "r") — no encryption
+# ============================================================
+/Applications/Cydia.app
+/Applications/blackra1n.app
+/Applications/FakeCarrier.app
+/Applications/Icy.app
+/Applications/IntelliScreen.app
+/Applications/MxTube.app
+/Applications/RockApp.app
+/Applications/SBSettings.app
+/Applications/WinterBoard.app
+/Library/MobileSubstrate/MobileSubstrate.dylib
+/Library/MobileSubstrate/DynamicLibraries/LiveClock.plist
+/Library/MobileSubstrate/DynamicLibraries/Veency.plist
+/Library/TweakInject/TweakInject.dylib
+/System/Library/LaunchDaemons/com.ikey.bbot.plist
+/System/Library/LaunchDaemons/com.saurik.Cydia.Startup.plist
+/private/var/tmp/cydia.log
+/bin/bash
+/bin/su
+/bin/bzip2
+/bin/cat
+/bin/chmod
+/bin/mv
+/bin/ls
+/usr/sbin/sshd
+/etc/apt
+/usr/bin/ssh
+
+# ============================================================
+# SOURCE: App (Swift) — sub_B41700 @ 0xB41700
+# Method: NSFileManager.fileExistsAtPath (write-test + path check)
+# Also uses /bin/bash and /usr/sbin/sshd from globals 0x4a68a30/40
+# ============================================================
+/Applications/Cydia.app          # via off_4A68A28 (pointer)
+/bin/bash                        # 0x4a68a30
+/usr/sbin/sshd                   # 0x4a68a40
+/etc/apt                         # 0x4a68a50
+# + inline Swift small strings (decoded from Swift string internals):
+# 0xEE00646873732F6E → "/n/ssh" (7 chars small string, "/usr/bin/ssh" likely)
+# 0xE900000000000068 → "h" prefix → "/bin/sh" likely
+# 0xE800000000000000 → empty/short string

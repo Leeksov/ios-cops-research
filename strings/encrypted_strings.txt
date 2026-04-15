@@ -1,0 +1,18 @@
+# Encrypted Strings — RC4
+# Algorithm: RC4
+# Key: "7a8f7h58"  (ASCII bytes: 37 61 38 66 37 68 35 38)
+# Encoding: hex → bytes → RC4 decrypt
+
+# String 1
+# Location: 0x3f1c44b  (global name: a655581cbba3c53)
+# Pointer:  0x4a4b4e8  (global name: ptr_a655581cbba3c53)
+# Used in:  sub_23D804 @ 0x23D804  (Google AdMob device check)
+ENCRYPTED_HEX_1=655581cbba3c5342988f5a8003aa497319600c51b5b21503d599b2612bd7
+DECRYPTED_1=/Developer/usr/bin/debugserver
+
+# String 2
+# Location: 0x3f1c563  (global name: a65738dd3f0325d)
+# Pointer:  0x4a4b530  (global name: ptr_a65738dd3f0325d)
+# Used in:  gadjs_gjbs @ 0x23DF70  (Google AdMob jailbreak status)
+ENCRYPTED_HEX_2=65738dd3f0325d4195d15a8003aa496212674d1aa3a308008ad381673ec9e2f950795e296bcb30c22b080b6c4714d9286ebcbc6907e8bfcdabb22de019e96ee47e3c48727fb1ec166cc1ce86f48809ac41a097bcda83216ae115779e791b6c9ed08975208c91723621c0e3316c3359a5940325c32e84a6fa79b060081945405f4f7868d7c7d25ef443b3d07590fb60faf262cb425e272486fc0c26016f9709694fa3498510a8847c73d678dc0df280ee904a12a9bf2351f2be83d66d85a84a5da5e865db085531794f7c6e896a52d5171f3660f0aaab5e7b51d5e777be899f2f66854218f0d50c7791fc32332c051d1366df56ada96eaae0e85a3bb83b5093b40ce6bd28a22b654c30a94f36216749c6b3c0100b08dcc08ad53287fa3bf27d0ebfaab1d78be9633929487dedce6f5a7f423833a82a8da831464ea301ac8db4a34a0e21824c33afed4f2575b9cecd79cbafb385a80f4ee0cb87f7c4e1f8fcd9976267b294b857b8dea9c1f5f0223fdf25ae2a05f2d43c55894ab50fdeb63da73a755da4c74a606dd0f3bb76070f8ed9f7a5221c881df6dfc7af22a3cc93175b97ae484e7c6440add752a0c03ef2f7b88c7a94042cd8f41155fa6561dc415c8d393a348495c3c3b87a55dc92d44092058cb85b3b14a04e5a6f3fd7bd9e1d7f9b8a53feec07797c54b3833d16404533908b251009067ef08b7f8af9ddbcd20792585d9166a28e36f8fdfda1c4475f4af12dbfbdbadfd5ab5a83647ceabeef256ee2e8398f8de8f5d2636a07f8bd5ff4df9caaf4a8ef5437bf7ab81714cd028def5c2174116237d0c80dcc4db19f155efdfbf458842a8ebe9e448ae3526e069cf13b3d47f660daae462dfeb5452f108a84c3808a462e634ce48a0e97b2fab754dc3e12c9090727620b9215e4c712a322791e190f99ee3aa1044763f7f1c31559b637c624a7f7131202f74497f13a4c866c474b9693e6710b9be23b8ea542d295f68fd753135fcf3344071d6583535f6f7d9a8b66116279976bc4327891155786ab6ad2240df073c8f9cd84bf66db472d573ff55ab10fcc6d34bbf569633e4933813b1b1fc2e9
+DECRYPTED_2=/bin/bash,/usr/sbin/sshd,/Applications/Cydia.app,/Applications/blackra1n.app,/Applications/FakeCarrier.app,/Applications/Icy.app,/Applications/IntelliScreen.app,/Applications/MxTube.app,/Applications/RockApp.app,/Applications/SBSettings.app,/Applications/WinterBoard.app,/etc/apt,/Library/MobileSubstrate/MobileSubstrate.dylib,/Library/MobileSubstrate/DynamicLibraries/LiveClock.plist,/Library/MobileSubstrate/DynamicLibraries/Veency.plist,/private/var/lib/cydia,/private/var/lib/apt/,/private/var/mobile/Library/SBSettings/Themes,/private/var/stash,/private/var/tmp/cr,/private/var/tmp/crw,/private/var/tmp/cydia.log,/private/var/tmp/st_data,/System/Library/LaunchDaemons/com.ikey.bbot.plist,/System/Library/LaunchDaemons/com.saurik.Cydia.Startup.plist,/var/root/test.app

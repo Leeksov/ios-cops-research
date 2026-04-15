@@ -1,0 +1,131 @@
+# All Security-Relevant Strings
+# Grouped by detection category
+# ============================================================
+
+
+# ──────────────────────────────────────────────────────────────
+# JAILBREAK PATHS — Google AdMob (RC4-encrypted, key: "7a8f7h58")
+# Source: gadjs_gjbs @ 0x23DF70 / gadjs_fua @ 0x244BCC
+# ──────────────────────────────────────────────────────────────
+/bin/bash
+/usr/sbin/sshd
+/Applications/Cydia.app
+/Applications/blackra1n.app
+/Applications/FakeCarrier.app
+/Applications/Icy.app
+/Applications/IntelliScreen.app
+/Applications/MxTube.app
+/Applications/RockApp.app
+/Applications/SBSettings.app
+/Applications/WinterBoard.app
+/etc/apt
+/Library/MobileSubstrate/MobileSubstrate.dylib
+/Library/MobileSubstrate/DynamicLibraries/LiveClock.plist
+/Library/MobileSubstrate/DynamicLibraries/Veency.plist
+/private/var/lib/cydia
+/private/var/lib/apt/
+/private/var/mobile/Library/SBSettings/Themes
+/private/var/stash
+/private/var/tmp/cr
+/private/var/tmp/crw
+/private/var/tmp/cydia.log
+/private/var/tmp/st_data
+/System/Library/LaunchDaemons/com.ikey.bbot.plist
+/System/Library/LaunchDaemons/com.saurik.Cydia.Startup.plist
+/var/root/test.app
+
+
+# ──────────────────────────────────────────────────────────────
+# JAILBREAK PATHS — Google AdMob debugserver check (RC4-encrypted)
+# Source: sub_23D804 @ 0x23D804
+# ──────────────────────────────────────────────────────────────
+/Developer/usr/bin/debugserver
+
+
+# ──────────────────────────────────────────────────────────────
+# JAILBREAK PATHS — IronSource (plaintext, fopen)
+# Source: sub_B3B8 @ 0x0B3B8
+# ──────────────────────────────────────────────────────────────
+/Applications/Cydia.app
+/Applications/blackra1n.app
+/Applications/FakeCarrier.app
+/Applications/Icy.app
+/Applications/IntelliScreen.app
+/Applications/MxTube.app
+/Applications/RockApp.app
+/Applications/SBSettings.app
+/Applications/WinterBoard.app
+/Library/MobileSubstrate/MobileSubstrate.dylib
+/Library/MobileSubstrate/DynamicLibraries/LiveClock.plist
+/Library/MobileSubstrate/DynamicLibraries/Veency.plist
+/Library/TweakInject/TweakInject.dylib
+/System/Library/LaunchDaemons/com.ikey.bbot.plist
+/System/Library/LaunchDaemons/com.saurik.Cydia.Startup.plist
+/private/var/tmp/cydia.log
+/bin/bash
+/bin/su
+/bin/bzip2
+/bin/cat
+/bin/chmod
+/bin/mv
+/bin/ls
+/usr/sbin/sshd
+/etc/apt
+/usr/bin/ssh
+
+
+# ──────────────────────────────────────────────────────────────
+# JAILBREAK PATHS — App Swift (NSFileManager.fileExistsAtPath)
+# Source: sub_B41700 @ 0xB41700
+# ──────────────────────────────────────────────────────────────
+/Applications/Cydia.app
+/bin/bash
+/usr/sbin/sshd
+/etc/apt
+# (+ additional inline Swift small-string paths — not fully recovered)
+
+
+# ──────────────────────────────────────────────────────────────
+# STEALTH — dlsym symbol names (not in import table)
+# Source: sub_1E989F4 @ 0x1E989F4
+# ──────────────────────────────────────────────────────────────
+kCFAllocatorNull
+CFDataCreateWithBytesNoCopy
+CFPropertyListCreateWithData
+CFPropertyListCreateFromXMLData
+CFStringCreateWithCStringNoCopy
+CFDictionaryGetValue
+CFGetTypeID
+CFStringGetTypeID
+CFStringGetCString
+CFRelease
+
+
+# ──────────────────────────────────────────────────────────────
+# STEALTH — direct file path read (bypasses UIDevice hook)
+# Source: sub_1E989F4 @ 0x1E989F4
+# ──────────────────────────────────────────────────────────────
+/System/Library/CoreServices/SystemVersion.plist
+ProductVersion
+
+
+# ──────────────────────────────────────────────────────────────
+# APP ATTEST — key storage path
+# Source: sub_45594 @ 0x45594
+# ──────────────────────────────────────────────────────────────
+attestKeyId
+
+
+# ──────────────────────────────────────────────────────────────
+# RC4 ENCRYPTION DETAILS
+# ──────────────────────────────────────────────────────────────
+# Key (both strings):  7a8f7h58
+# Key address:         0x3f1c3e4
+#
+# String 1 (debugserver path):
+#   Ciphertext @ 0x3f1c44b  (pointer @ 0x4a4b4e8)
+#   Plaintext:  /Developer/usr/bin/debugserver
+#
+# String 2 (26 JB paths, comma-separated):
+#   Ciphertext @ 0x3f1c563  (pointer @ 0x4a4b530)
+#   Plaintext:  /bin/bash,/usr/sbin/sshd,/Applications/Cydia.app,...
