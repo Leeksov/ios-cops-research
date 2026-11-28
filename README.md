@@ -1,4 +1,4 @@
-# cops-analysis
+# ios-cops-research
 
 Static reverse-engineering analysis of a Unity-based iOS binary.  
 Focused on **anti-debug**, **jailbreak detection**, **integrity checks**, **hook detection**, and **stealth techniques**.
